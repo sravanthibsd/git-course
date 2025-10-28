@@ -1,1 +1,6 @@
+<<<<<<< HEAD
 Get the user data
+=======
+process rhr file
+feature branch push
+>>>>>>> feature1
